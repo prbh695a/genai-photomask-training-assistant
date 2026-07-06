@@ -58,6 +58,9 @@ This project can be useful as a concept for:
 - responsible AI experimentation
 - project-based GenAI portfolio building
 
+## Videos
+http://u.pc.cd/JSC7
+
 ## Disclaimer
 
 This is a personal learning and portfolio project. It is not an official company document, process description, or certified technical training material.
